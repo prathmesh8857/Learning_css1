@@ -1,0 +1,19 @@
+.t_shadow{
+            color: chocolate;
+            text-shadow: 6px 6px 6px gray;
+            font-size: 100px;
+            text-align: center;
+        }
+
+.b_shadow{
+    box-shadow: 100px 100px 100px gray;
+} 
+
+.img_ratio {
+  width: 250px;
+ 
+}
+
+.d_shadow{
+    filter: drop-shadow(3px 4px 4px red);
+}

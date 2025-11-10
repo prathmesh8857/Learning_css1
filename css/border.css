@@ -1,0 +1,41 @@
+.b_prop{
+    border: 13px outset gray;
+}
+.b_prop1{
+    border: 13px inset red;
+}
+.b_prop2{
+    border: 13px solid blue;
+}
+.b_prop3{
+    border: 13px dashed violet;
+}
+.b_prop4{
+    border: 13px dotted darkolivegreen;
+}
+.b_prop5{
+    border: 13px double chartreuse ;
+}
+.b_redius{
+    border-radius: 50%;
+}
+.b_redius1{
+    border-radius: 80px 30px 80px 30px;
+    border-top-left-radius: 80px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 80px;
+    border-bottom-left-radius: 30px;
+}
+
+.b_color{
+    border-color: blue green yellow brown;
+    border: 8px double red;
+    border-top-color:blue ;
+    border-right-color:yellow ;
+    border-bottom-color:green ;
+    border-left-color:brown ;
+}
+img{
+    height: 300px;
+    width: 300px;
+}
